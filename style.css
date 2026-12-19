@@ -8,18 +8,21 @@ a{
         border-style: solid;
     border-color:rgb(184, 154, 146);
     background-color:blanchedalmond;
+ position: absolute;
+  inset: 0;
   margin: auto;
   width: 50%;
-margin-top:25%;
+  height: 50%;
 };
 .Menu-content{
-    margin:0 auto;
+    margin:auto;
 }
 
 body{
+    display:flex;
     background-color:rgb(176, 253, 227);
 }
-#start_button:hover{
+.button:hover{
     background-color:red;
 }
 button{
@@ -31,12 +34,22 @@ button{
     height:50px;
     background-color:rgb(160, 130, 95)
 }
+h1{
+    margin-bottom:100px;
+}
 .button{
        color:aliceblue;
     border:0;
     margin-top:5px;
-    margin-bottom:5px;
-    width:100px;
+    margin-bottom:50px;
+    width:500px;
     height:50px;
     background-color:rgb(160, 130, 95)
+}
+
+#treedecoration{
+    text-align:bottom;
+    position:relative;
+    width:300px;
+    height:300px;
 }
