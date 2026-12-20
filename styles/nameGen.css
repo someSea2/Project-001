@@ -1,0 +1,48 @@
+@font-face {
+  font-family: myFont; /* set name */
+  src: "https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap"; /* url of the font */
+}
+
+.pixelify-sans {
+  font-family: "Pixelify Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 2;
+  font-style: normal;
+}
+body{
+  height:100vh;
+background: radial-gradient(circle, #ffffff 0%, #b0fde3 100%);
+}
+.gen-container{
+        border-style: solid;
+    border-color:rgb(184, 154, 146);
+    background-color:blanchedalmond;
+ position:absolute ;
+  inset: 0;
+  margin: auto;
+  width: 50%;
+  height: 50%;
+}
+.gen-content{
+        text-align:left;
+}
+
+
+.button{
+       color:aliceblue;
+    border:0;
+    margin-top:5px;
+    margin-bottom:5px;
+    width:100px;
+    height:50px;
+    background-color:rgb(160, 130, 95)
+}
+.spacing{
+  margin:10px;
+}
+#generator_output{
+  margin-left:100px;
+}
+#generate_button{
+    margin-left:100px;
+}
