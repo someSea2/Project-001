@@ -41,6 +41,7 @@ function renderText(text){
 }
 function generate(){
     console.log("generating")
+    
     let word1 = onomatopoeias[Math.floor(Math.random()*onomatopoeias.length)]
     let word2 = bodySenses[Math.floor(Math.random()*bodySenses.length)]
     console.log(word1,word2)
